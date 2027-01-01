@@ -9,7 +9,13 @@ Senior Machine Learning Engineer at Haleon, Bengaluru. 10+ years building produc
 - [**kaggle-s6e10-airline-satisfaction**](https://github.com/VijaiKMathew/kaggle-s6e10-airline-satisfaction): reproducible tabular stacking pipeline. Private LB 0.96238, rank 220 of 3,747 (top 6%). One command to reproduce.
 - [**k12-math-misconception-detection**](https://github.com/VijaiKMathew/k12-math-misconception-detection): Qwen2.5 and DeBERTa ensemble. Honest 5-fold CV 0.68089, public LB 0.62483.
 
-Other competition repos: [orbit-wars](https://github.com/VijaiKMathew/orbit-wars), [playground-series-s6e11](https://github.com/VijaiKMathew/playground-series-s6e11), [memecoins-pump-or-dump](https://github.com/VijaiKMathew/memecoins-pump-or-dump).
+- [**enveda-casmi-2026**](https://github.com/VijaiKMathew/enveda-casmi-2026): molecule identification from MS/MS spectra, post-mortem and code. Private rank 2,480 of 7,275.
+
+All competitions: [competitions page](https://vijaikmathew.github.io/competitions.html).
+
+- [**playground-series-s6e11**](https://github.com/VijaiKMathew/playground-series-s6e11): credit card fraud stacking, with a write-up on two label leaks. Private rank 514 of 3,768.
+
+Other competition repos: [orbit-wars](https://github.com/VijaiKMathew/orbit-wars), [memecoins-pump-or-dump](https://github.com/VijaiKMathew/memecoins-pump-or-dump).
 
 ### Links
 
